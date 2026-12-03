@@ -1,3 +1,15 @@
+# [v1.0.2](https://github.com/Muriel-Salvan/cleanroom/compare/v1.0.1...v1.0.2) (2026-12-03 18:51:56)
+
+## Global changes
+### Patches
+
+* [chore(deps): update test dependencies and enable rubocop-yard](https://github.com/Muriel-Salvan/cleanroom/commit/2b97b3d21dba7b6c03f82547c1cc7283989e84c8)
+
+## Changes for deps
+### Patches
+
+* [chore(deps): update test dependencies and enable rubocop-yard](https://github.com/Muriel-Salvan/cleanroom/commit/2b97b3d21dba7b6c03f82547c1cc7283989e84c8)
+
 # [v1.0.1](https://github.com/Muriel-Salvan/cleanroom/compare/v1.0.0...v1.0.1) (2026-09-10 12:48:16)
 
 ## Global changes
